@@ -91,10 +91,7 @@ streamlit run app/streamlit_app.py
 ```
 
 ## Results (fill in once you've run evaluation)
-
-| Model                  | Precision@10 | Recall@10 | NDCG@10 |
-|------------------------|--------------|-----------|---------|
-| Popularity baseline    |              |           |         |
-| Collaborative filtering|              |           |         |
-| Content-based          |              |           |         |
-| Hybrid                 |              |           |         |
+| Model | Precision@10 | Recall@10 | NDCG@10 |
+| ------ | ------ | ------ | ------ |
+| Popularity | 0.0031 | 0.0094 | 0.0065 |
+| ALS (default) | 0.0025 | 0.0078 | 0.0058 |
