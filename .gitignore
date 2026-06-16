@@ -1,0 +1,19 @@
+# Data
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.ipynb_checkpoints/
+
+# Models
+*.pkl
+*.npz
+
+# Misc
+.DS_Store
+.env
